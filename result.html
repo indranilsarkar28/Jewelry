@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jewelry Recommendation Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="result-page">
+
+  <!-- Loading screen (Step 5) -->
+  <section id="loading">
+    <div class="container quiz-container" style="text-align:center;padding:60px">
+      <div class="spinner" aria-hidden="true"></div>
+      <h3 style="margin-top:18px">Finding your perfect match...</h3>
+      <p class="note">We analyze your answers and prepare recommendations.</p>
+    </div>
+  </section>
+
+  <!-- Results screen (Step 6) -->
+  <section id="results" class="hidden">
+    <div class="container quiz-container">
+      <button id="back-to-quiz" class="btn ghost">&larr; Back to Quiz</button>
+      <h2 id="results-title" style="margin-top:12px">Your Jewelry Match</h2>
+      <p id="results-desc" class="subtitle">Personalized recommendation based on your answers.</p>
+
+      <div id="recommendations" class="recommendations" style="margin-top:20px;display:grid;grid-template-columns:repeat(1,1fr);gap:12px"></div>
+
+      <div style="margin-top:20px;display:flex;gap:12px;justify-content:flex-end">
+        <button id="retake-btn" class="btn ghost">Retake Quiz</button>
+        <button id="save-btn" class="btn primary">Save Results</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

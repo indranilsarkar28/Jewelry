@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jewelry Recommendation Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  
+  <!-- Quiz screen (Step 2) -->
+  <section id="quiz" class="quiz">
+    <div class="quiz-container container">
+      <div class="quiz-header">
+        <div class="progress">
+          <div class="progress-bar" id="progress-bar" style="width:0%"></div>
+        </div>
+        <div class="q-count">Question <span id="q-current">1</span>/<span id="q-total">5</span></div>
+      </div>
+
+      <h2 id="question-title" class="question-title">Which metal finish do you prefer?</h2>
+
+      <div id="options" class="options">
+        <button class="option">Yellow Gold</button>
+        <button class="option">White Gold / Silver</button>
+        <button class="option">Rose Gold</button>
+        <button class="option">Mixed Metals</button>
+      </div>
+
+      <div class="quiz-actions">
+        <button id="prev-btn" class="btn ghost" disabled>Previous</button>
+        <button id="next-btn" class="btn primary">Next</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
